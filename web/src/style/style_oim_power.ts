@@ -1105,7 +1105,7 @@ export default function layers(): LayerSpecificationWithZIndex[] {
       }
     },
     {
-      zorder: 570,
+      zorder: 562,
       id: 'power_line_label_low_zoom',
       type: 'symbol',
       filter: all(power_visible_p, any(['>', get('voltage'), 350], hvdc_p)),
