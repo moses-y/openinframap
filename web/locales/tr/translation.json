@@ -1,9 +1,9 @@
 {
-    "nav": {
-        "about": "hakkında",
-        "stats": "istatistikler",
-        "exports": "dışa aktarımlar"
-    },
+  "nav": {
+    "about": "hakkında",
+    "stats": "istatistikler",
+      "exports": "dışa aktarımlar"
+  },
     "edit": {
         "edit": "Düzenle",
         "remote": "Uzaktan denetimle düzenle (JOSM vb.)",
@@ -121,7 +121,7 @@
         "place": "Yer"
     },
     "info": {
-        "location": "Konum",
+      "location": "Konum",
         "generation-method": "Üretim yöntemi",
         "substation-type": "Trafo merkezi türü",
         "reference": "Referans",
